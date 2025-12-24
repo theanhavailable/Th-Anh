@@ -1,0 +1,7 @@
+{
+  "name": "English Script vs Subtitle Checker",
+  "description": "An AI-powered tool to compare original scripts against auto-generated subtitles, identifying spelling and punctuation errors with detailed explanations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
